@@ -17,3 +17,5 @@ CREATE TABLE users (
     creation_date DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 ```
+## Getting the SQL File
+To get the SQL file of the table creation, run the command: `sudo mysqldump -u root music_app_db > music_app_db.sql`
