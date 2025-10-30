@@ -2,7 +2,7 @@
 
 In WSL, run the command: `sudo apt install mysql-server`
 
-Creating the database:
+## Creating the database:
 
 To enter the mysql terminal, enter the command: `sudo mysql -u root`
 Then, run the following SQL commands:
