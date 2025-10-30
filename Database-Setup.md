@@ -1,4 +1,4 @@
-## Downloading mysql:
+## Downloading MySQL:
 
 In WSL, run the command: `sudo apt install mysql-server`
 
