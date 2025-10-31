@@ -20,7 +20,7 @@
 
 **Install dependencies:**
 
-cd .path/to/frontend
+`cd .path/to/frontend`
 
 `npm install`
 
