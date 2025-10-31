@@ -1,4 +1,4 @@
-# Prerequisites
+# Installation
 
 ## Run the following
 
