@@ -43,8 +43,8 @@ Use this folder to import shadcn components.
 
 # Naming Conventions
 
-In the app folder: All routes are lowercase. 
+In the app folder (/src/app): All routes are lowercase. 
 
-In the component folder: page folders are in PascalCase (HomePage, MyAccount, etc.). File names in these folders are all lowercase.
+In the pages folder within the components folder (/src/components/pages): page folders are in PascalCase (HomePage, AccountPage, etc.). File names in these folders are all lowercase.
 
 In the shared and ui folders: All UI components made by YOU are named in PascalCase. All imported components are all lowercase. This is to differentiate between your components and shadcn or other imported components.
