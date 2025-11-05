@@ -41,7 +41,7 @@ Use this folder to import shadcn components.
 
 .dark: json of theme colors for dark mode
 
-## Naming Conventions
+# Naming Conventions
 
 In the app folder: All routes are lowercase. 
 
