@@ -10,4 +10,4 @@ Theming: https://ui.shadcn.com/docs/theming
 
 DarkMode: https://ui.shadcn.com/docs/dark-mode
 
-(to understand how importing, implementing, and styling works for imported components)
+(to understand how importing, implementing, and styling works for shadcn components)
