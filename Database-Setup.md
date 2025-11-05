@@ -25,7 +25,7 @@ To get the SQL file of the table creation, run the command: `sudo mysqldump -u r
 Log into mysql as root, by entering the command: `sudo mysql -u root`
 run  the following commands:
 ```
-CREATE USER 'new_user'@'localhost' IDENTIFIED BY 'new_password'; # Put your username in new_user and password in new_password
+CREATE USER 'new_user'@'localhost' IDENTIFIED BY 'new_password'; # Put your username and password
 GRANT ALL PRIVILEGES ON music_app_db.* TO 'new_user'@'localhost';
 FLUSH PRIVILEGES;
 ```
