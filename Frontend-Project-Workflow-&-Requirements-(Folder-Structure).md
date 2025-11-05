@@ -40,3 +40,11 @@ Use this folder to import shadcn components.
 .root: json of theme colors for light mode
 
 .dark: json of theme colors for dark mode
+
+## Naming Conventions
+
+In the app folder: All routes are lowercase. 
+
+In the component folder: page folders are in PascalCase (HomePage, MyAccount, etc.). File names in these folders are all lowercase.
+
+In the shared and ui folders: All UI components made by YOU are named in PascalCase. All imported components are all lowercase. This is to differentiate between your components and shadcn or other imported components.
