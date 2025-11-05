@@ -35,7 +35,7 @@ FLUSH PRIVILEGES;
 Run the command: `mysql -u user -p < ~/music-app/music_app_db.sql`
 
 Then enter the password you put in the previous steps to run the SQL file.
-To ensure it worked, log into mysql with your user: `mysql -u uddin -p`
+To ensure it worked, log into mysql with your user: `mysql -u <username> -p`
 
 Then run the following commands:
 ```
