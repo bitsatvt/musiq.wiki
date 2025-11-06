@@ -12,11 +12,12 @@ They align with some of the modern Git-based workflows.
   - The task number this related to. This ties to the board everyone has been invited to with all tasks listed.
   - What was changed and why
   - Any dependencies or testing steps required for the reviewers to download
+  - Screenshots of any new/changed UI components
 - **Draft PRs:**  
   Draft PRs are a **recognized industry practice** that allows developers to share early work for visibility or initial feedback before the final review.  
   This approach helps teams avoid large, last-minute merges and improves collaboration. 
   - Any draft PR should **be labeled "DRAFT"** somewhere in the description.
-- **Scope:** Keep PRs focused. Large, unrelated changes should be split into smaller ones.
+- **Scope:** Keep PRs focused. Large, unrelated changes should be split into smaller ones. Many companies prohibit PRs that add over 500 lines of code, but try to stay well under this limit.
 - **Branch Naming:** Follow the convention `<task#>-short-description`. For example, '13-main-page-prototype' would be a descriptive branch name.
 
 ---
