@@ -33,7 +33,7 @@ They align with some of the modern Git-based workflows.
 
 ## Communication & Etiquette
 
-- **Respectful Tone:** Feedback should focus on the code — not the coder. Use constructive phrasing such as:
+- **Respectful Tone:** Feedback should focus on the code. Use constructive phrasing such as:
   > “Consider refactoring this for readability.”  
   instead of  
   > “This is wrong.”
