@@ -18,33 +18,17 @@ They align with some of the modern Git-based workflows.
   This approach helps teams avoid large, last-minute merges and improves collaboration. 
   - Any draft PR should **be labeled "DRAFT"** somewhere in the description.
 - **Scope:** Keep PRs focused. Large, unrelated changes should be split into smaller ones. Many companies prohibit PRs that add over 500 lines of code, but try to stay well under this limit.
+  - For example, if you are working on creating a new quiz, this should be split into 3 PRs: a database PR, a backend PR, and a frontend PR.
 - **Branch Naming:** Follow the convention `<task#>-short-description`. For example, '13-main-page-prototype' would be a descriptive branch name.
+  - Continue working in that branch until the feature is done. For example, if you are working on a new quiz, keep working on that branch for the database PR, backend PR, and frontend PR and after the frontend PR is merged in, then the branch can be closed.
 
 ---
 
-## Review Process
+## Implementation Docs
 
-- **Reviewer Assignment:** Only reviewers **explicitly requested** should leave formal review comments. One lead and non-lead should be requested.
-- **Response Time:** Assigned reviewers should aim to review within **2 business days**.
-- **Merging:** Leads will merge once required approvals and checks have passed.
-- **Revisions:** Authors are responsible for addressing comments and resolving conversations before merging.
-- **Non-blocking Feedback:** Optional suggestions can be shared in chat or as comments marked “optional.”
-
----
-
-## Communication & Etiquette
-
-- **Respectful Tone:** Feedback should focus on the code. Use constructive phrasing such as:
-  > “Consider refactoring this for readability.”  
-  instead of  
-  > “This is wrong.”
-- **Collaborative Reviews:** Ask clarifying questions when something is unclear. Assume good intent.
-- **Role Boundaries:**  
-  - Leads coordinate reviews, merge approvals, and overall architecture decisions.  
-  - Reviewers provide feedback only on assigned PRs.  
-- **Naming and Structure Decisions:**  
-  Major decisions should be reviewed and approved by project leads before implementation.
-
+- Implementation Docs should go over your overall process for the feature/task you are accomplishing and how you will accomplish it.
+- The doc should properly be split into parts and that should structure how the PRs are made and what each PR will contain.
+- If you plan to deviate from the plan covered in the implementation doc, then please reach out to the project lead to get approval before making a change.
 ---
 
 ## Quality & Consistency
