@@ -52,7 +52,7 @@ Two inputs come from each answer, two settings come from each question, and six 
 
 | Param | Meaning | Notes |
 | --- | --- | --- |
-| t | Seconds from question start to the correct answer | See [[Measuring time](https://claude.ai/chat/7d78d826-442a-4237-a93f-cbf036e3fae8?artifact=8b8dc693-27e0-4e26-bf76-afc445a678d0#measuring-time)](#measuring-time) |
+| t | Seconds from question start to the correct answer
 | I | Wrong choices picked before the correct one | 0 to N − 1 |
 
 ### Question settings
@@ -162,7 +162,7 @@ K=\left(1-\frac{1}{N-1}\right)^{q}
 
 1. **Write a pure function**, `score(t, I, T, N, config)`, with no hard-coded constants.
 2. **Add property-based unit tests:** scores stay within [F, C]; they never increase with t or I; an instant first try equals C; all wrong or timeout equals F; the anti-spam constraint holds for every preset at every N in use; the quiz score does not change with quiz length.
-3. **Implement timing.** Use the method chosen under [[Measuring time](https://claude.ai/chat/7d78d826-442a-4237-a93f-cbf036e3fae8?artifact=8b8dc693-27e0-4e26-bf76-afc445a678d0#measuring-time)](#measuring-time), and enforce the timeout on the server in every case.
+3. **Implement timing.** Use the method chosen under measuring time, and enforce the timeout on the server in every case.
 4. **Build a tuning harness:** a small script or notebook that plots score against t for each value of I, so the team can adjust p, q and α visually.
 5. **Playtest and adjust** the constants using real response-time data.
 
