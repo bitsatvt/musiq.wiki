@@ -1,3 +1,4 @@
+<html><head></head><body><p>
 </ul></body></html>Each quiz question is scored from the time to a correct answer and the number of wrong picks, on a scale from a floor F to a ceiling C. Accuracy controls how much the speed bonus is worth, so spamming answers cannot score well. At the end of a quiz, question scores are combined into a final score on a fixed scale, so quiz length does not change it.
 
 ## Goals
