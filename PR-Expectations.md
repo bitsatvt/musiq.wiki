@@ -13,6 +13,7 @@ They align with some of the modern Git-based workflows.
   - What was changed and why
   - Any dependencies or testing steps required for the reviewers to download
   - Screenshots of any new/changed UI components
+  - What you did to test your own code (unit tests, Postman, etc.)
 - **Draft PRs:**  
   Draft PRs are a **recognized industry practice** that allows developers to share early work for visibility or initial feedback before the final review.  
   This approach helps teams avoid large, last-minute merges and improves collaboration. 
@@ -21,7 +22,6 @@ They align with some of the modern Git-based workflows.
   - For example, if you are working on creating a new quiz, this should be split into 3 PRs: a database PR, a backend PR, and a frontend PR.
 - **Branch Naming:** Follow the convention `<task#>-short-description`. For example, '13-main-page-prototype' would be a descriptive branch name.
   - Continue working in that branch until the feature is done. For example, if you are working on a new quiz, keep working on that branch for the database PR, backend PR, and frontend PR and after the frontend PR is merged in, then the branch can be closed.
-
 ---
 
 ## Implementation Docs
@@ -46,7 +46,7 @@ They ensure:
 - Clear ownership  
 - A professional, inclusive development culture  
 
-If there’s any confusion or disagreement about these guidelines, please email idevgan@vt.edu or maggielum04@vt.edu. 
+If there’s any confusion or disagreement about these guidelines, please email farhanuddin@vt.edu. 
 
 ---
 
