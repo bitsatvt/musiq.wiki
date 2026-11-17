@@ -82,7 +82,7 @@ Two inputs come from each answer, two settings come from each question, and seve
 
 | Param | Meaning | Notes |
 | --- | --- | --- |
-| t | Seconds from question start to the correct answer | See [[Measuring time](https://claude.ai/chat/7d78d826-442a-4237-a93f-cbf036e3fae8?artifact=8b8dc693-27e0-4e26-bf76-afc445a678d0#measuring-time)](#measuring-time) |
+| t | Seconds from question start to the correct answer
 | I | Wrong choices picked before the correct one | 0 to N − 1 |
 
 ### Question settings
@@ -138,7 +138,7 @@ Every preset satisfies r ≤ α, so each passes the anti-spam constraint for any
 
 With the Balanced preset and N = 4, a first-try answer scores 1000 inside the grace period and 550 at timeout; each wrong pick drops the whole curve.
 
-![[Question score vs. time for 0–3 wrong answers, Balanced preset, N = 4](https://claude.ai/chat/images/scoring_curves.png)](images/scoring_curves.png)
+![[Question score vs. time for 0–3 wrong answers, Balanced preset, N = 4]
 
 ### Desmos expressions
 
@@ -170,7 +170,7 @@ K=A(1)
 
 1. **Write pure functions**, `score(t, I, T, N, config)` and `finalScore(scores, config)`, with no hard-coded constants.
 2. **Add property-based unit tests:** question scores stay within [F, C]; they never increase with t or I; an instant first try equals C; all wrong or timeout equals F; A(1) ≤ α for every preset across a wide range of N (for example 2 to 100); the final score does not change with quiz length.
-3. **Implement timing.** Use the method chosen under [[Measuring time](https://claude.ai/chat/7d78d826-442a-4237-a93f-cbf036e3fae8?artifact=8b8dc693-27e0-4e26-bf76-afc445a678d0#measuring-time)](#measuring-time), and enforce the timeout on the server in every case.
+3. **Implement timing.** Use the method chosen under measuring time, and enforce the timeout on the server in every case.
 4. **Build a tuning harness:** a small script or notebook that plots score against t for each value of I and several values of N, so the team can adjust p, r and α visually.
 5. **Playtest and adjust** the constants using real response-time data.
 
@@ -202,7 +202,4 @@ All tuning constants live in one config file, not inside the formula. Presets be
 - The grace period is a fixed number of seconds.
 - Scores are continuous; round only for display.
 - The final quiz score is the sum of question scores scaled to a fixed ceiling M.
-
-### Open questions
-
-- [ ] Which timing method: server-side, client-side or hybrid?
+- Server Side timing
